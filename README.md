@@ -158,7 +158,7 @@ While this public repository showcases the project's capabilities, architecture,
 
 **Private Workflow Repository:**
 
-[🔐 Telegram Reminder AI Agent — Complete n8n Workflows](https://github.com/ajey-amreesh/telegram-reminder-ai-agent-json_workflows)
+[🔐 Telegram Reminder AI Agent — Complete n8n Workflows](https://github.com/ajey-amreesh/telegram-reminder-ai-agent-workflows/tree/main/json_workflows)
 
 Access to the complete implementation can be provided to authorised technical reviewers during interviews or professional evaluations.
 
