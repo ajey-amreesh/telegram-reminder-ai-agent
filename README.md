@@ -148,11 +148,19 @@ Telegram interaction screenshots demonstrate reminder creation, clarification co
 
 **[🖼️ Browse Telegram Output Screenshots](./Screenshots/telegram_output_screenshots/)**
 
-## 🔐 Complete Workflow Implementation
+## 🔒 Complete Workflow Implementation
 
-The complete n8n workflow exports and supporting implementation files are maintained in a separate private repository to protect the underlying workflow architecture and implementation assets.
+The complete n8n workflow exports and supporting implementation files are maintained in a separate private repository.
 
-**Private workflow implementation:** Access can be provided to authorised technical reviewers upon request.
+The implementation is kept under restricted access to protect the underlying workflow architecture, reusable automation logic, and development assets from unrestricted distribution.
+
+While this public repository showcases the project's capabilities, architecture, documentation, and demonstrations, the private repository maintains the complete technical implementation.
+
+**Private Workflow Repository:**
+
+[🔐 Telegram Reminder AI Agent — Complete n8n Workflows](https://github.com/ajey-amreesh/telegram-reminder-ai-agent-json_workflows)
+
+Access to the complete implementation can be provided to authorised technical reviewers during interviews or professional evaluations.
 
 ## 🎯 Project Outcome
 
