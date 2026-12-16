@@ -1,3 +1,4 @@
+
 # ⏰ Telegram Reminder AI Agent
 
 An intelligent, conversational reminder management system built using n8n and Telegram Bot API. It allows users to create, manage, modify, and track reminders through natural-language conversations, with contextual clarification, date and time validation, and safe action handling.
@@ -131,21 +132,21 @@ The system incorporates safeguards to protect reminder accuracy and user intent.
 
 The automation is organised into dedicated workflow components for reminder operations, pending-action management, and supporting processes.
 
-**[📁 Explore Workflow Architecture Screenshots](./workflow-screenshots/)**
+**[📁 Explore Workflow Architecture Screenshots](./Screenshots/workflow_screenshots/)**
 
-Screenshots will document the individual workflows, their connections, and important implementation logic.
+Screenshots document the individual workflows, their connections, and important implementation logic.
 
 ## 📄 Complete Project Documentation
 
 The project documentation provides a detailed explanation of the agent's purpose, reminder operations, conversational behaviour, clarification handling, date and time validation, and safety mechanisms.
 
-**[📖 View Complete Technical Documentation (PDF)](./docs/reminder_ai_agent_project_summary.pdf)**
+**[📖 View Complete Technical Documentation (PDF)](./pdf_documentation/reminder_ai_agent_project_summary.pdf)**
 
 ## 📸 Application Screenshots
 
-Telegram interaction screenshots demonstrating reminder creation, clarification conversations, reminder management, and response handling will be included here.
+Telegram interaction screenshots demonstrate reminder creation, clarification conversations, reminder management, and response handling.
 
-**[🖼️ Browse Application Screenshots](./screenshots/)**
+**[🖼️ Browse Telegram Output Screenshots](./Screenshots/telegram_output_screenshots/)**
 
 ## 🔐 Complete Workflow Implementation
 
@@ -160,4 +161,3 @@ The result is a conversational reminder assistant that goes beyond basic schedul
 It combines natural-language understanding, contextual follow-up handling, structured reminder operations, date and time validation, and controlled tool execution into a unified Telegram experience.
 
 The focus is on making reminder management conversational, reliable, and safe — allowing users to manage their tasks through ordinary messages rather than rigid commands or manual data entry.
-
